@@ -19,7 +19,6 @@ public class ClassCrudEmpleadoImp  implements IEmpleado{
 		em.persist(tblempleado);
 		em.getTransaction().commit();
 		em.close();
-	
 	}
 
 	@Override
