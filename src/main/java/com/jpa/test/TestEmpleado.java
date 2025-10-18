@@ -15,8 +15,8 @@ public class TestEmpleado {
 		ClassCrudEmpleadoImp crud=new ClassCrudEmpleadoImp();
 		
 		//registrarEmpleado(crud);
-		//listarEmpleado(crud);
-		eliminarEmpleado(crud);
+		listarEmpleado(crud);
+		//eliminarEmpleado(crud);
 		//buscarEmpleado(crud);
 
 	}
